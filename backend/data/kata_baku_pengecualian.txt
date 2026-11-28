@@ -1,0 +1,2 @@
+# Kata yang sah dipakai sehari-hari; tidak boleh ditandai tidak baku walau ada rujukan silang di dataset
+tugas

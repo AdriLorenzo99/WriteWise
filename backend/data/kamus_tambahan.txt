@@ -1,0 +1,25 @@
+# Singkatan dan istilah akademik yang disetujui tim (satu per baris, huruf kecil)
+abstrak
+bibliografi
+metodologi
+variabel
+hipotesis
+kualitatif
+kuantitatif
+signifikan
+referensi
+dll
+dsb
+dst
+yg
+dng
+dkk
+mis
+hlm
+tsb
+e-mail
+online
+website
+internet
+email
+wi-fi
